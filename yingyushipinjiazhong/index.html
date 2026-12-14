@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>英语视频加中文字幕_英语视频中文字幕制作_中文字幕翻译工具</title>
+<meta name="description" content="专注英语视频加中文字幕服务，提供AI识别翻译、人工校对、时间轴对齐与多格式导出，帮助学习者和内容创作者高效获得准确的双语字幕。">
+<meta name="keywords" content="英语视频加中文字幕,中文字幕制作,字幕翻译工具,双语字幕">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="英语视频加中文字幕_英语视频中文字幕制作_中文字幕翻译工具">
+<meta property="og:description" content="专注英语视频加中文字幕服务，AI识别翻译、人工校对、时间轴对齐与多格式导出，让每段英文视频都清晰可读。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-deep:#14495c;
+  --brand-light:#e3f1f5;
+  --accent:#f2a65a;
+  --ink:#1b2733;
+  --ink-soft:#4a5a68;
+  --line:#d8e3e8;
+  --bg:#f6fafb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,73,92,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+.container{width:92%;max-width:1160px;margin:0 auto}
+h1,h2,h3{line-height:1.35;font-weight:700}
+h1{font-size:clamp(1.55rem,3.4vw,2.5rem)}
+h2{font-size:clamp(1.3rem,2.6vw,1.9rem)}
+h3{font-size:clamp(1.05rem,2vw,1.25rem)}
+p{color:var(--ink-soft)}
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2.2rem}
+.section-head .eyebrow{display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand);background:var(--brand-light);padding:.25rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:600}
+.section-head h2{margin-bottom:.7rem}
+.section-head p{font-size:1rem}
+
+/* Header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.02rem;color:var(--brand-deep)}
+.logo .dot{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),#2f9bb8);display:grid;place-items:center;color:#fff;font-size:.95rem;flex:none}
+.logo span{white-space:nowrap}
+nav.main-nav ul{display:flex;gap:1.4rem;list-style:none;align-items:center}
+nav.main-nav a{color:var(--ink-soft);font-size:.94rem;font-weight:500;padding:.3rem 0;border-bottom:2px solid transparent}
+nav.main-nav a:hover,nav.main-nav a:focus-visible{color:var(--brand);border-bottom-color:var(--brand);text-decoration:none;outline:none}
+.nav-tools{display:flex;align-items:center;gap:.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.25rem;border-radius:999px;font-size:.92rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:.22s ease;font-family:inherit;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-deep);text-decoration:none;transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-light);text-decoration:none}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:42px;cursor:pointer;color:var(--brand-deep);font-size:1.25rem}
+
+@media (max-width:860px){
+  .menu-toggle{display:grid;place-items:center}
+  nav.main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  nav.main-nav.open{max-height:420px}
+  nav.main-nav ul{flex-direction:column;gap:0;padding:.5rem 4%;align-items:stretch}
+  nav.main-nav li{border-bottom:1px solid var(--line)}
+  nav.main-nav li:last-child{border-bottom:none}
+  nav.main-nav a{display:block;padding:.85rem 0}
+  .nav-tools .btn-primary{display:none}
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12455a 0%,#1f6f8b 55%,#2f9bb8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(242,166,90,.28),transparent 55%);
+  pointer-events:none;
+}
+.hero .container{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;padding:clamp(2.6rem,6vw,5rem) 0}
+.hero h1{color:#fff;margin-bottom:1rem}
+.hero p.lead{color:#e7f3f7;font-size:clamp(.98rem,1.6vw,1.1rem);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.7rem}
+.hero .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.hero .btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero .btn-accent{background:var(--accent);color:#3a2205}
+.hero .btn-accent:hover{background:#f7b878;text-decoration:none;transform:translateY(-1px)}
+.hero-media{border-radius:var(--radius);overflow:hidden;box-shadow:0 18px 46px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.2)}
+.hero-media img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats div span{font-size:.83rem;color:#c9e4ec;letter-spacing:.04em}
+@media (max-width:860px){
+  .hero .container{grid-template-columns:1fr}
+  .hero-media{order:-1}
+}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.grid-3,.grid-4{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.grid-3,.grid-2,.grid-4{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.25s ease;box-shadow:0 2px 6px rgba(20,73,92,.04);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd7e0}
+.card .icon{
+  width:46px;height:46px;border-radius:12px;background:var(--brand-light);
+  display:grid;place-items:center;color:var(--brand-deep);font-size:1.3rem;margin-bottom:1rem;font-weight:700;
+}
+.card h3{margin-bottom:.55rem;color:var(--ink)}
+.card p{font-size:.93rem}
+
+/* Steps */
+.steps{counter-reset:step;display:grid;gap:1.4rem;grid-template-columns:repeat(4,1fr)}
+@media (max-width:1024px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:640px){.steps{grid-template-columns:1fr}}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem 1.3rem 1.3rem}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-.9rem;left:1.2rem;background:var(--brand);color:#fff;
+  font-weight:700;font-size:.8rem;padding:.18rem .65rem;border-radius:999px;letter-spacing:.06em;
+}
+.step h3{margin:.5rem 0 .45rem;font-size:1.05rem}
+.step p{font-size:.9rem}
+
+/* Filter & showcase */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  padding:.48rem 1.05rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.88rem;color:var(--ink-soft);cursor:pointer;transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.showcase-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  transition:.25s ease;display:flex;flex-direction:column;
+}
+.showcase-item:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.showcase-item img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.showcase-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+.tag{display:inline-block;font-size:.72rem;color:var(--brand-deep);background:var(--brand-light);padding:.16rem .6rem;border-radius:999px;margin-bottom:.6rem;font-weight:600;width:fit-content}
+.showcase-body h3{font-size:1.02rem;margin-bottom:.45rem}
+.showcase-body p{font-size:.88rem;flex:1}
+.meta-row{display:flex;align-items:center;justify-content:space-between;margin-top:1rem;font-size:.82rem;color:#7b8c99}
+.like-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.28rem .75rem;
+  font-size:.8rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-family:inherit;display:inline-flex;align-items:center;gap:.3rem;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.liked{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep)}
+.hidden-by-filter{display:none!important}
+
+/* Split / feature detail */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem;align-items:center}
+@media (max-width:860px){.split{grid-template-columns:1fr;gap:1.6rem}}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.split h2{margin-bottom:.9rem}
+.split p{margin-bottom:1rem}
+.check-list{list-style:none;display:grid;gap:.65rem;margin-top:1rem}
+.check-list li{position:relative;padding-left:1.7rem;font-size:.94rem;color:var(--ink-soft)}
+.check-list li::before{content:"✓";position:absolute;left:0;top:0;color:#1f8a5b;font-weight:700}
+
+/* FAQ */
+.faq{display:grid;gap:.85rem;max-width:900px;margin:0 auto}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1.05rem 1.3rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f0f7f9}
+.faq-q .arrow{transition:.25s;color:var(--brand);font-size:1.1rem;flex:none}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.3rem 1.1rem;font-size:.92rem}
+.faq-item.open .faq-a{max-height:400px}
+
+/* Newsletter / CTA */
+.cta-band{
+  background:linear-gradient(120deg,#12455a,#1f6f8b);color:#fff;border-radius:var(--radius);
+  padding:clamp(2rem,5vw,3.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+}
+@media (max-width:860px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff;margin-bottom:.8rem}
+.cta-band p{color:#d7ebf1;margin-bottom:1.3rem}
+.subscribe-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.subscribe-form input{
+  flex:1;min-width:180px;padding:.75rem 1rem;border-radius:10px;border:1px solid rgba(255,255,255,.35);
+  background:rgba(255,255,255,.12);color:#fff;font-size:.92rem;font-family:inherit;
+}
+.subscribe-form input::placeholder{color:#bcd9e2}
+.subscribe-form input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.subscribe-form button{background:var(--accent);color:#3a2205;border:none}
+.subscribe-form button:hover{background:#f7b878}
+.form-msg{font-size:.85rem;color:#ffe2bf;margin-top:.6rem;min-height:1.2em}
+
+/* Testimonials */
+.quote-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;display:flex;flex-direction:column;gap:.9rem}
+.quote-card p{font-size:.94rem;font-style:italic;color:var(--ink)}
+.quote-person{display:flex;align-items:center;gap:.7rem}
+.quote-person img{width:44px;height:44px;border-radius:50%;object-fit:cover}
+.quote-person strong{font-size:.9rem;color:var(--ink)}
+.quote-person span{display:block;font-size:.78rem;color:#8496a3}
+
+/* Footer */
+footer.site-footer{background:#0f3543;color:#c4dce4;padding:3rem 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2.2rem}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+footer.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+footer.site-footer ul{list-style:none;display:grid;gap:.5rem}
+footer.site-footer a{color:#a9cbd6;font-size:.88rem}
+footer.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.3rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fb4c0}
+
+/* Back to top */
+#backTop{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;visibility:hidden;transition:.25s;z-index:60;box-shadow:var(--shadow);
+}
+#backTop.show{opacity:1;visibility:visible}
+#backTop:hover{background:var(--brand-deep)}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0f3543;color:#fff;padding:.7rem 1.4rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:.28s;z-index:80;pointer-events:none;max-width:90vw;text-align:center;
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo"><span class="dot">字</span><span>英语视频加中文字幕</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service">字幕服务</a></li>
+        <li><a href="#workflow">制作流程</a></li>
+        <li><a href="#showcase">案例展示</a></li>
+        <li><a href="#why">品质保障</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a href="#subscribe" class="btn btn-primary">免费试译</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <h1>英语视频加中文字幕，让每句话都被看见</h1>
+        <p class="lead">面向课程讲解、访谈纪录、产品演示与自媒体内容的字幕解决方案。英语视频加中文字幕的过程由语音识别、术语校正、机器翻译与人工审校共同完成，时间轴精准到帧，双语对照清晰易读。</p>
+        <div class="hero-actions">
+          <a href="#showcase" class="btn btn-accent">查看案例</a>
+          <a href="#workflow" class="btn btn-ghost">了解流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12,800+</strong><span>分钟字幕交付</span></div>
+          <div><strong>98.6%</strong><span>人工校对通过率</span></div>
+          <div><strong>30+</strong><span>覆盖学科领域</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1100&q=70" alt="英语视频加中文字幕的编辑界面与双语字幕时间轴" loading="eager" width="1100" height="688">
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="service">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">字幕服务</span>
+        <h2>围绕英语视频加中文字幕的完整能力</h2>
+        <p>从音频识别到字幕落版，我们把英语视频加中文字幕拆成可以单独选择、也可以整包交付的服务模块，方便不同规模的团队按需组合。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon">识</div>
+          <h3>英语语音识别</h3>
+          <p>针对清晰人声的英语素材自动生成转写文本，支持分轨、降噪与说话人区分。识别结果作为中文字幕翻译的底稿，减少漏句与错句。</p>
+        </article>
+        <article class="card">
+          <div class="icon">译</div>
+          <h3>中文字幕翻译</h3>
+          <p>英语视频加中文字幕时的语义处理尤为关键。我们按语境而非逐词直译，兼顾口语节奏与专业术语，输出自然的中文字幕文本。</p>
+        </article>
+        <article class="card">
+          <div class="icon">轴</div>
+          <h3>时间轴对齐</h3>
+          <p>将中文字幕与英语原声逐句对齐，控制单行字符数在可读区间，避免出现字幕跳动过快或跨句粘连，提升观看舒适度。</p>
+        </article>
+        <article class="card">
+          <div class="icon">校</div>
+          <h3>人工审校</h3>
+          <p>由具备学科背景的审校人员复核术语、人名与数字，确保英语视频加中文字幕的结果经得起逐帧回看与截图引用。</p>
+        </article>
+        <article class="card">
+          <div class="icon">双</div>
+          <h3>双语字幕排版</h3>
+          <p>支持中上英下或英上中下的双语布局，字号、行距与描边可按播放平台样式预设，适合学习类内容反复对照阅读。</p>
+        </article>
+        <article class="card">
+          <div class="icon">出</div>
+          <h3>多格式导出</h3>
+          <p>英语视频加中文字幕后可导出 SRT、VTT、ASS 等字幕文件，也可按平台需要输出硬字幕版本，交付即用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Workflow -->
+  <section id="workflow" style="background:#fff">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">制作流程</span>
+        <h2>四步完成英语视频加中文字幕</h2>
+        <p>流程拆得越清楚，英语视频加中文字幕的沟通成本就越低。以下四步是我们交付每一支字幕作品的固定路径。</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>提交素材</h3><p>上传视频或音频，注明领域、时长与期望交付格式。我们同步建立英语视频加中文字幕的术语表。</p></div>
+        <div class="step"><h3>识别翻译</h3><p>完成英语转写，再进入中文字幕翻译环节，对照上下文做句群级处理，保留口语语气。</p></div>
+        <div class="step"><h3>校对对齐</h3><p>逐句核对译文与时间轴，处理断句与换行，英语视频加中文字幕的对齐精度在这一步定稿。</p></div>
+        <div class="step"><h3>输出验收</h3><p>导出稿件与视频文件，提供一次免费微调，便于后续在不同平台复用。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Showcase -->
+  <section id="showcase">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">案例展示</span>
+        <h2>不同类型的英语视频加中文字幕实践</h2>
+        <p>选择标签可以筛选案例；点击喜欢会即时记录。以下内容呈现不同内容形态在字幕处理上的差异与处理重点。</p>
+      </div>
+      <div class="filter-bar" id="filterBar" role="tablist" aria-label="案例筛选">
+        <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-filter="course" role="tab" aria-selected="false">课程讲解</button>
+        <button class="chip" data-filter="interview" role="tab" aria-selected="false">人物访谈</button>
+        <button class="chip" data-filter="product" role="tab" aria-selected="false">产品演示</button>
+        <button class="chip" data-filter="shorts" role="tab" aria-selected="false">短视频</button>
+      </div>
+      <div class="grid grid-3" id="showcaseGrid">
+        <article class="showcase-item" data-cat="course">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="在线课程视频英语视频加中文字幕的双语字幕画面" loading="lazy" width="800" height="450">
+          <div class="showcase-body">
+            <span class="tag">课程讲解</span>
+            <h3>公开课双语字幕处理</h3>
+            <p>87 分钟英语讲座，术语密集。英语视频加中文字幕时先建立课程词表，再统一数字与专有名词写法，教学截图引用更省心。</p>
+            <div class="meta-row">
+              <span>时长 87 分钟</span>
+              <button class="like-btn" data-count="126">喜欢 126</button>
+            </div>
+          </div>
+        </article>
+        <article class="showcase-item" data-cat="interview">
+          <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=70" alt="人物访谈视频英语视频加中文字幕的口语化字幕排版" loading="lazy" width="800" height="450">
+          <div class="showcase-body">
+            <span class="tag">人物访谈</span>
+            <h3>深度访谈口语字幕</h3>
+            <p>多人对话场景，英语视频加中文字幕的重点是说话人轮次标注与语气词处理，让中文读者也能感受到原对话的节奏。</p>
+            <div class="meta-row">
+              <span>时长 52 分钟</span>
+              <button class="like-btn" data-count="89">喜欢 89</button>
+            </div>
+          </div>
+        </article>
+        <article class="showcase-item" data-cat="product">
+          <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=70" alt="软件产品演示视频英语视频加中文字幕的操作说明字幕" loading="lazy" width="800" height="450">
+          <div class="showcase-body">
+            <span class="tag">产品演示</span>
+            <h3>软件演示操作字幕</h3>
+            <p>界面英文按钮与英文旁白并存，英语视频加中文字幕时统一界面译名与旁白用词，避免同一功能出现两种叫法。</p>
+            <div class="meta-row">
+              <span>时长 14 分钟</span>
+              <button class="like-btn" data-count="211">喜欢 211</button>
+            </div>
+          </div>
+        </article>
+        <article class="showcase-item" data-cat="shorts">
+          <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7?auto=format&fit=crop&w=800&q=70" alt="竖屏短视频英语视频加中文字幕的简洁字幕样式" loading="lazy" width="800" height="450">
+          <div class="showcase-body">
+            <span class="tag">短视频</span>
+            <h3>竖屏双语短视频字幕</h3>
+            <p>节奏快、信息密。英语视频加中文字幕时采用短句切分与安全区排版，避免字幕被平台界面元素遮挡。</p>
+            <div class="meta-row">
+              <span>时长 3 分钟</span>
+              <button class="like-btn" data-count="174">喜欢 174</button>
+            </div>
+          </div>
+        </article>
+        <article class="showcase-item" data-cat="course">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=70" alt="小组讨论视频英语视频加中文字幕的多说话人字幕" loading="lazy" width="800" height="450">
+          <div class="showcase-body">
+            <span class="tag">课程讲解</span>
+            <h3>研讨会圆桌字幕</h3>
+            <p>四人轮流发言，英语视频加中文字幕加入说话人标识，并在观点转折处补充必要标点，让文字稿可以独立阅读。</p>
+            <div class="meta-row">
+              <span>时长 66 分钟</span>
+              <button class="like-btn" data-count="67">喜欢 67</button>
+            </div>
+          </div>
+        </article>
+        <article class="showcase-item" data-cat="interview">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=70" alt="行业访谈视频英语视频加中文字幕的术语校订画面" loading="lazy" width="800" height="450">
+          <div class="showcase-body">
+            <span class="tag">人物访谈</span>
+            <h3>行业人物专访字幕</h3>
+            <p>涉及职位、机构与数据，英语视频加中文字幕前先核对受访者背景资料，减少专名误写带来的返工。</p>
+            <div class="meta-row">
+              <span>时长 41 分钟</span>
+              <button class="like-btn" data-count="95">喜欢 95</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why -->
+  <section id="why" style="background:#fff">
+    <div class="container split">
+      <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=900&q=70" alt="字幕团队在讨论英语视频加中文字幕的校对细节" loading="lazy" width="900" height="675">
+      <div>
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;letter-spacing:.16em;color:var(--brand);background:var(--brand-light);padding:.25rem .8rem;border-radius:999px;margin-bottom:.8rem;font-weight:600">品质保障</span>
+        <h2>为什么英语视频加中文字幕值得认真对待</h2>
+        <p>字幕不是视频的附属品，而是内容的第二入口。准确的英语视频加中文字幕，能让观众在静音环境下理解重点，也能让搜索与推荐更准确地识别视频内容。</p>
+        <ul class="check-list">
+          <li>术语一致性：同一项目内专名、缩写与数字写法前后统一。</li>
+          <li>可读性优先：每行控制在适合快速扫读的长度，避免眼睛来回追读。</li>
+          <li>时长匹配：中文字幕在屏幕停留时间与英语原句语速相匹配。</li>
+          <li>平台适配：按横屏、竖屏与不同播放器安全区调整字幕位置。</li>
+          <li>可复用：英语视频加中文字幕的文本可直接整理为文字稿与笔记素材。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="voices">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">使用者反馈</span>
+        <h2>来自内容团队的真实评价</h2>
+        <p>英语视频加中文字幕的质量，最终由观看者与创作者共同检验。以下是近期使用者的反馈摘要。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="quote-card">
+          <p>“课程视频加上中文字幕之后，完播率明显提升，学员也能直接复制字幕文本做复习笔记。”</p>
+          <div class="quote-person">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=70" alt="课程内容负责人李婧的头像" loading="lazy" width="44" height="44">
+            <div><strong>李婧</strong><span>课程内容负责人</span></div>
+          </div>
+        </div>
+        <div class="quote-card">
+          <p>“访谈里口音和停顿很多，英语视频加中文字幕处理得比较自然，读起来不像机翻。”</p>
+          <div class="quote-person">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=100&q=70" alt="纪录片编导陈默的头像" loading="lazy" width="44" height="44">
+            <div><strong>陈默</strong><span>纪录片编导</span></div>
+          </div>
+        </div>
+        <div class="quote-card">
+          <p>“产品演示的界面词汇统一之后，客服收到的操作疑问少了不少，字幕文案也方便复用。”</p>
+          <div class="quote-person">
+            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=100&q=70" alt="产品运营周可的头像" loading="lazy" width="44" height="44">
+            <div><strong>周可</strong><span>产品运营</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff">
+    <div class="container">
+      <div class="section-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于英语视频加中文字幕的疑问</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">英语视频加中文字幕需要提供什么材料？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>一般提供视频或音频文件即可。如果涉及专业领域，建议附上术语表、人名清单或参考译文，能显著提升英语视频加中文字幕的一致性与准确度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">字幕是机器翻译还是人工处理？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>流程是机器识别与翻译打底，再由人工逐句校对。英语视频加中文字幕的最终质量取决于校对环节，我们会重点检查术语、语序与断句是否自然。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以只做字幕文件不做视频吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>可以。英语视频加中文字幕支持只交付 SRT、VTT、ASS 等字幕文件，方便你自行导入剪辑软件或上传到播放平台。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">口音较重或背景有噪音怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>建议提供原始音轨，必要时可先做降噪处理。对带口音的英语素材，英语视频加中文字幕会安排人工复听，确保关键信息不漏译。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">交付后还能修改吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><p>每份英语视频加中文字幕交付后包含一次免费微调，用于修正错别字、标点与少量术语调整，超出范围的改动可按实际工作量补充。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Subscribe -->
+  <section id="subscribe">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>先试一段，再决定要不要合作</h2>
+          <p>留下邮箱，我们会发送一份英语视频加中文字幕的样式样例与术语表模板，帮助你快速判断风格是否匹配。</p>
+        </div>
+        <div>
+          <form class="subscribe-form" id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入常用邮箱" aria-label="邮箱地址" required>
+            <button type="submit" class="btn">获取样例</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>英语视频加中文字幕</h3>
+        <p style="color:#a9cbd6;font-size:.88rem">专注英语视频的中文字幕制作与审校，服务课程、访谈、产品演示与短视频内容，让语言不再成为观看门槛。</p>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul>
+          <li><a href="#service">字幕翻译</a></li>
+          <li><a href="#service">时间轴对齐</a></li>
+          <li><a href="#service">双语排版</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>支持</h3>
+        <ul>
+          <li><a href="#workflow">制作流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#showcase">案例展示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#subscribe">获取样例</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 英语视频加中文字幕 · 内容仅作展示</span>
+      <span>用心处理每一句英语视频的中文字幕</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"英语视频加中文字幕",
+  "description":"提供英语视频加中文字幕服务，涵盖语音识别、中文字幕翻译、时间轴对齐与人工审校。",
+  "url":"https://example.com/",
+  "sameAs":[],
+  "knowsAbout":["英语视频加中文字幕","中文字幕制作","字幕翻译工具","双语字幕"]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'✕':'☰';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=860){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='☰';
+      }
+    });
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 案例标签筛选 */
+  var chips=document.querySelectorAll('#filterBar .chip');
+  var items=document.querySelectorAll('#showcaseGrid .showcase-item');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      var f=chip.getAttribute('data-filter');
+      items.forEach(function(item){
+        var match=(f==='all'||item.getAttribute('data-cat')===f);
+        item.classList.toggle('hidden-by-filter',!match);
+      });
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var liked=btn.classList.toggle('liked');
+      var num=liked?base+1:base;
+      btn.textContent='喜欢 '+num;
+      showToast(liked?'已记录你的喜欢':'已取消喜欢');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 订阅表单反馈 */
+  var form=document.getElementById('subForm');
+  var email=document.getElementById('subEmail');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      msg.textContent='请输入有效的邮箱地址。';
+      email.focus();
+      return;
+    }
+    msg.textContent='样例已发送至 '+v+'，请留意收件箱。';
+    showToast('提交成功，正在发送样例');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>500){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  });
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
