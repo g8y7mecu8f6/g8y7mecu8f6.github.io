@@ -1,0 +1,969 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>x疯狂多人xcafe_多人联机咖啡厅_线下社交聚会空间</title>
+<meta name="description" content="x疯狂多人xcafe是面向年轻人打造的多人联机咖啡厅品牌，提供线下聚会、桌游社交、主题咖啡与深夜食堂体验，欢迎预约到店。">
+<meta name="keywords" content="x疯狂多人xcafe,多人联机咖啡厅,线下社交聚会空间,桌游咖啡馆,主题咖啡厅">
+<link rel="canonical" href="https://www.xcrazymulticafe.example/">
+<meta property="og:title" content="x疯狂多人xcafe_多人联机咖啡厅_线下社交聚会空间">
+<meta property="og:description" content="x疯狂多人xcafe是面向年轻人打造的多人联机咖啡厅品牌，提供线下聚会、桌游社交、主题咖啡与深夜食堂体验。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#ff5a3c;
+  --brand-dark:#d63a1f;
+  --brand-soft:#ffe8e2;
+  --accent:#2a9d8f;
+  --accent-soft:#dff3f0;
+  --ink:#1e2430;
+  --ink-2:#4a5164;
+  --ink-3:#7a8194;
+  --line:#e7e2dd;
+  --bg:#fdf8f4;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(30,36,48,.08);
+  --shadow-lg:0 18px 46px rgba(30,36,48,.14);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;letter-spacing:.2px}
+p{margin:0 0 1em}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--ink);color:#fff;padding:.7rem 1rem;z-index:200;border-radius:0 0 10px 0}
+.skip-link:focus{left:0}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(253,248,244,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.85rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.4px;
+  color:var(--ink);
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#ff8a5c 55%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:800;
+  box-shadow:0 6px 16px rgba(255,90,60,.32);
+}
+.logo-text{white-space:nowrap}
+.logo-text span{color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .7rem;color:var(--ink);
+}
+.nav-toggle .bars{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle .bars::before,.nav-toggle .bars::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle .bars::before{top:-6px}
+.nav-toggle .bars::after{top:6px}
+.main-nav ul{display:flex;gap:.35rem;align-items:center}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;
+  font-size:.93rem;color:var(--ink-2);font-weight:500;transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-soft);color:var(--brand-dark)}
+.main-nav a.active{background:var(--brand);color:#fff}
+.header-cta{
+  background:var(--ink);color:#fff;padding:.55rem 1.05rem;border-radius:12px;
+  font-size:.92rem;font-weight:600;transition:.22s;white-space:nowrap;
+}
+.header-cta:hover{background:var(--brand);transform:translateY(-2px)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4rem);
+  background:
+    radial-gradient(1100px 460px at 12% -10%,rgba(255,90,60,.16),transparent 60%),
+    radial-gradient(900px 460px at 92% 8%,rgba(42,157,143,.16),transparent 62%),
+    linear-gradient(180deg,#fff 0%,var(--bg) 100%);
+}
+.hero-inner{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:var(--accent-soft);color:#17756b;font-weight:600;font-size:.85rem;
+  padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem;
+  border:1px solid rgba(42,157,143,.25);
+}
+.hero-badge i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{
+  font-size:clamp(1.9rem,4.2vw,3rem);font-weight:800;letter-spacing:.5px;margin-bottom:.5em;
+}
+.hero h1 em{
+  font-style:normal;color:var(--brand);
+  background:linear-gradient(180deg,transparent 62%,rgba(255,90,60,.22) 62%);
+}
+.hero-lead{font-size:clamp(1rem,1.6vw,1.1rem);color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.78rem 1.4rem;border-radius:14px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;transition:.22s;white-space:nowrap;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(255,90,60,.3)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,90,60,.36)}
+.btn-ghost{background:var(--card);color:var(--ink);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-dark);font-weight:800;line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+.hero-visual{position:relative}
+.hero-visual .frame{
+  border-radius:26px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:6px solid #fff;transform:rotate(-1.2deg);
+}
+.hero-visual .frame img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-float{
+  position:absolute;background:#fff;border-radius:16px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);font-size:.85rem;font-weight:600;
+  display:flex;align-items:center;gap:.5rem;border:1px solid var(--line);
+}
+.hero-float.one{bottom:-1rem;left:-.6rem}
+.hero-float.two{top:-.9rem;right:-.5rem;background:var(--ink);color:#fff;border-color:transparent}
+.hero-float .dot{width:9px;height:9px;border-radius:50%;background:var(--accent)}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:46em;margin-bottom:2.2rem}
+.sec-tag{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:1.5px;
+  color:var(--brand-dark);background:var(--brand-soft);
+  padding:.28rem .8rem;border-radius:999px;margin-bottom:.85rem;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);font-weight:800}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+
+/* ---------- features ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:.26s;position:relative;overflow:hidden;
+}
+.card::after{
+  content:"";position:absolute;inset:auto -40% -60% auto;width:180px;height:180px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,90,60,.1),transparent 70%);transition:.3s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:rgba(255,90,60,.35)}
+.card:hover::after{transform:scale(1.25)}
+.card .ico{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-size:1.25rem;margin-bottom:.9rem;
+}
+.card h3{font-size:1.08rem;margin-bottom:.4rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0}
+
+/* ---------- filter / menus ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;align-items:center;gap:.5rem;margin-left:auto;min-width:240px;flex:1 1 240px}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--card);font-size:.92rem;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--ink-3)}
+.menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(255px,1fr));gap:1.2rem}
+.menu-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.26s;
+}
+.menu-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg)}
+.menu-card .thumb{position:relative;overflow:hidden}
+.menu-card .thumb img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:.5s}
+.menu-card:hover .thumb img{transform:scale(1.07)}
+.menu-card .tagline{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(30,36,48,.82);color:#fff;
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;font-weight:600;backdrop-filter:blur(4px);
+}
+.menu-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.menu-body h3{font-size:1.02rem;margin:0}
+.menu-body p{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.menu-meta{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.price{color:var(--brand-dark);font-weight:800;font-size:1.02rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);
+  background:#fff;border-radius:999px;padding:.32rem .7rem;font-size:.84rem;font-weight:600;color:var(--ink-2);
+  transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.like-btn.liked{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark)}
+.like-btn .heart{transition:.2s;display:inline-block}
+.like-btn.liked .heart{transform:scale(1.2)}
+.empty-tip{color:var(--ink-3);font-size:.95rem;padding:1.6rem 0;display:none}
+.empty-tip.show{display:block}
+
+/* ---------- schedule ---------- */
+.timeline{display:grid;gap:1rem}
+.event{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.4rem;display:grid;grid-template-columns:120px 1fr auto;gap:1.2rem;align-items:center;
+  transition:.26s;
+}
+.event:hover{border-color:rgba(42,157,143,.4);box-shadow:var(--shadow);transform:translateY(-3px)}
+.event-date{
+  background:var(--accent-soft);color:#136a61;border-radius:14px;padding:.75rem .6rem;text-align:center;
+  font-weight:700;font-size:.9rem;line-height:1.35;
+}
+.event-date b{display:block;font-size:1.4rem;color:#0f5a52}
+.event-info h3{font-size:1.05rem;margin:0 0 .25rem}
+.event-info p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.badge{
+  font-size:.78rem;font-weight:700;padding:.3rem .7rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-dark);white-space:nowrap;
+}
+
+/* ---------- faq ---------- */
+.faq-list{max-width:56em;margin:0 auto}
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  margin-bottom:.75rem;overflow:hidden;transition:.2s;
+}
+.faq-item.open{border-color:rgba(255,90,60,.4);box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;background:none;border:0;text-align:left;padding:1.05rem 1.2rem;
+  font-size:1rem;font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q .plus{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;background:var(--brand-soft);
+  color:var(--brand-dark);display:grid;place-items:center;font-weight:800;transition:.25s;
+}
+.faq-item.open .plus{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1.1rem}
+.faq-a p{color:var(--ink-2);font-size:.94rem;margin:0}
+.faq-a p+p{margin-top:.6rem}
+
+/* ---------- stories / comments ---------- */
+.story-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.story{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  display:flex;flex-direction:column;gap:.8rem;transition:.26s;
+}
+.story:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:rgba(42,157,143,.35)}
+.story-top{display:flex;align-items:center;gap:.75rem}
+.avatar{
+  width:44px;height:44px;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+}
+.story-top b{display:block;font-size:.95rem}
+.story-top small{color:var(--ink-3);font-size:.8rem}
+.story blockquote{margin:0;font-size:.94rem;color:var(--ink-2);border-left:3px solid var(--brand-soft);padding-left:.85rem}
+.story-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .78rem;
+  font-size:.82rem;font-weight:600;color:var(--ink-2);transition:.2s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.mini-btn.on{background:var(--accent-soft);border-color:var(--accent);color:#136a61}
+
+/* ---------- cta band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#1e2430,#2b3244 60%,#3a2f3d);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center;
+  position:relative;overflow:hidden;
+}
+.cta-band::before{
+  content:"";position:absolute;right:-90px;top:-90px;width:280px;height:280px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,90,60,.35),transparent 70%);
+}
+.cta-band h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.5rem}
+.cta-band p{color:#c8cede;margin:0}
+.cta-band .btn-primary{align-self:center;justify-self:end}
+.cta-band ul{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.cta-band ul li{
+  font-size:.84rem;background:rgba(255,255,255,.12);padding:.28rem .75rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.16);
+}
+
+/* ---------- contact ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;align-items:start}
+.contact-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;
+}
+.contact-card h3{font-size:1.1rem}
+.info-list li{display:flex;gap:.7rem;padding:.6rem 0;border-bottom:1px dashed var(--line);font-size:.94rem;color:var(--ink-2)}
+.info-list li:last-child{border-bottom:0}
+.info-list b{color:var(--ink);flex:0 0 5.2em}
+.mini-form{display:grid;gap:.8rem}
+.mini-form label{font-size:.86rem;font-weight:600;color:var(--ink-2);display:block;margin-bottom:.28rem}
+.mini-form input,.mini-form select,.mini-form textarea{
+  width:100%;padding:.65rem .85rem;border-radius:12px;border:1px solid var(--line);
+  font-family:inherit;font-size:.94rem;color:var(--ink);background:#fff;
+}
+.mini-form textarea{min-height:96px;resize:vertical}
+.form-note{font-size:.82rem;color:var(--ink-3);margin:0}
+.form-ok{
+  display:none;background:var(--accent-soft);color:#136a61;border:1px solid rgba(42,157,143,.35);
+  border-radius:12px;padding:.7rem .9rem;font-size:.9rem;font-weight:600;
+}
+.form-ok.show{display:block}
+
+/* ---------- footer ---------- */
+.site-footer{background:#181d27;color:#b6bccb;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p{font-size:.9rem;color:#9aa2b4;margin:0 0 .6rem}
+.site-footer a{color:#c8cede;font-size:.9rem;transition:.2s}
+.site-footer a:hover{color:var(--brand)}
+.site-footer li{padding:.24rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.82rem;color:#8790a3;
+}
+
+/* ---------- floating ---------- */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--ink);color:#fff;border:0;display:grid;place-items:center;font-size:1.05rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.28s;z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:5.4rem;transform:translate(-50%,14px);
+  background:rgba(30,36,48,.93);color:#fff;padding:.65rem 1.15rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;transition:.28s;z-index:150;
+  box-shadow:var(--shadow-lg);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem}
+  .hero-visual{max-width:560px}
+  .cta-band{grid-template-columns:1fr}
+  .cta-band .btn-primary{justify-self:start}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--bg);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.25rem}
+  .main-nav a{padding:.7rem .9rem}
+  .header-cta{display:none}
+  .event{grid-template-columns:88px 1fr;gap:1rem}
+  .event .badge{grid-column:2;justify-self:start}
+  .contact-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .hero-float{font-size:.78rem;padding:.55rem .75rem}
+  .hero-float.two{right:0}
+  .hero-float.one{left:0}
+}
+@media (max-width:480px){
+  body{font-size:15px}
+  .hero h1{font-size:1.72rem}
+  .stat b{font-size:1.28rem}
+  .menu-grid{grid-template-columns:1fr}
+  .story-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="x疯狂多人xcafe 首页">
+      <span class="logo-mark" aria-hidden="true">X</span>
+      <span class="logo-text">x疯狂多人<span>xcafe</span></span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span class="bars" aria-hidden="true"></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#features">空间亮点</a></li>
+        <li><a href="#menu">菜单</a></li>
+        <li><a href="#schedule">本周活动</a></li>
+        <li><a href="#stories">玩家评价</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约到店</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">立即预约</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <span class="hero-badge"><i aria-hidden="true"></i>多人联机咖啡厅 · 线下社交聚会空间</span>
+        <h1>x疯狂多人xcafe：把<em>多人联机</em>的快乐，搬到一间真实的咖啡厅</h1>
+        <p class="hero-lead">在这里，屏幕里的开黑队友变成对面坐着的朋友，一杯手冲的时间足够打完一局排位。x疯狂多人xcafe 以多人联机咖啡厅为核心形态，为城市里的年轻玩家提供桌游社交、主题咖啡、深夜食堂与主题赛事聚会的线下社交聚会空间，让每一次到店都能找到同频的人。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约座位</a>
+          <a class="btn btn-ghost" href="#menu">看看今晚的菜单</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>32</b><span>联机座位与开黑隔间</span></div>
+          <div class="stat"><b>180+</b><span>桌游与主机游戏库</span></div>
+          <div class="stat"><b>7 天</b><span>每周玩家主题活动</span></div>
+          <div class="stat"><b>4.8 分</b><span>到店玩家综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=80" width="1000" height="750" alt="x疯狂多人xcafe 多人联机咖啡厅内玩家围坐对战与分享饮品的场景" loading="eager">
+        </div>
+        <div class="hero-float one"><span class="dot" aria-hidden="true"></span>今晚还有 6 个开黑座位</div>
+        <div class="hero-float two">DLC 无限续杯 · 22:00 后免打扰</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">空间亮点</span>
+        <h2>一间为“一起玩”而设计的多人联机咖啡厅</h2>
+        <p>很多城市的咖啡馆适合独处，但少有人把“组队”这件事当成空间设计的起点。x疯狂多人xcafe 从动线、电源、声学与座位排布开始，为线下社交聚会空间重新做了一套方案。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>每个座位都能通电</h3>
+          <p>32 个座位配备独立插座与 USB-C 快充口，电竞椅高度可调，桌面预留手柄支架位置。带上设备就能开一局，不需要为电量焦虑，也不必反复寻找插线板。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">👥</div>
+          <h3>四人起的小队隔间</h3>
+          <p>半封闭隔间让多人联机时的语音交流更清晰，也让陌生人之间的破冰更自然。隔间按小时开放，适合六到十人的固定队伍长期聚会，也方便临时拼桌组队。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎲</div>
+          <h3>180+ 桌游与主机游戏库</h3>
+          <p>从策略重策到聚会毛线，从主机大作到独立小品，游戏库每季度更新。店内有专职游戏引导师，帮第一次接触桌游的朋友在十分钟内上手，避免规则阅读耗掉整个晚上。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">☕</div>
+          <h3>自带吧台的主题咖啡</h3>
+          <p>吧台由咖啡师独立运营，手冲、冷萃与特调按季度更换主题。多人联机咖啡厅的饮品不必复杂，但要在长时间聚会里保持稳定口感，所以我们把出杯时间控制在四分钟以内。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🌙</div>
+          <h3>深夜食堂时段</h3>
+          <p>21:00 后切换为深夜菜单，关东煮、咖喱饭与热可可成为主角。这个时段的灯光会同步调暗，让多人联机咖啡厅从明亮的下午茶空间，转成更适合长局游戏的夜间据点。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🏆</div>
+          <h3>每周主题赛事</h3>
+          <p>固定举办小型赛事与主题夜，包括机制挑战赛、桌游竞速与新手教学局。赛事不设门槛，重在把同一款游戏的爱好者聚到同一张桌子上，让线下社交聚会空间真正产生连接。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" style="background:linear-gradient(180deg,#fff,var(--bg))">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">菜单与项目</span>
+        <h2>今晚喝什么，玩什么</h2>
+        <p>点击标签筛选你想尝试的项目，也可以直接搜索关键词。饮品、简餐与体验项目均可单独点单，不需要整套购买，多人联机咖啡厅的消费节奏应该由队伍自己决定。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="菜单分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="coffee">咖啡特调</button>
+        <button class="chip" data-filter="food">深夜简餐</button>
+        <button class="chip" data-filter="play">联机体验</button>
+        <div class="search-box">
+          <input type="search" id="menuSearch" placeholder="搜索：冷萃 / 咖喱饭 / 赛事局" aria-label="搜索菜单项目">
+        </div>
+      </div>
+      <div class="menu-grid" id="menuGrid"></div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的项目，换个关键词试试，或者点击“全部”查看完整菜单。</p>
+    </div>
+  </section>
+
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">本周活动</span>
+        <h2>把时间留给同一张桌子</h2>
+        <p>x疯狂多人xcafe 的每周活动围绕多人联机咖啡厅的社交属性设计，从新手教学局到主题赛事，覆盖不同时长与难度，方便临时到店的玩家按兴趣参与。</p>
+      </div>
+      <div class="timeline">
+        <article class="event">
+          <div class="event-date">12 月<b>05</b>周五</div>
+          <div class="event-info">
+            <h3>新手友好机制夜</h3>
+            <p>游戏引导师带玩三款规则轻量的聚会桌游，全程中文讲解，零基础也能在两小时内完成三局。适合第一次来多人联机咖啡厅的朋友。</p>
+          </div>
+          <span class="badge">免费参与</span>
+        </article>
+        <article class="event">
+          <div class="event-date">12 月<b>07</b>周日</div>
+          <div class="event-info">
+            <h3>四人小队竞速赛</h3>
+            <p>四人对战小型赛事，胜者带走当季限定挂耳与贴纸套装。现场设置观赛区，落败的队伍也能坐在吧台边聊到打烊。</p>
+          </div>
+          <span class="badge">需预约</span>
+        </article>
+        <article class="event">
+          <div class="event-date">12 月<b>12</b>周五</div>
+          <div class="event-info">
+            <h3>深夜开黑专场</h3>
+            <p>22:00 后进入免打扰时段，隔间与大桌全部开放，配无限续杯饮品。这是多人联机咖啡厅最受欢迎的时间段，建议提前一天锁定座位。</p>
+          </div>
+          <span class="badge">限 12 组</span>
+        </article>
+        <article class="event">
+          <div class="event-date">12 月<b>20</b>周六</div>
+          <div class="event-info">
+            <h3>冬季主题桌游日</h3>
+            <p>全日桌游自由局，同时开设两场主题教学。吧台同步上架冬季特调，从单人阅读到多人合作，一整天都能找到合适的位置。</p>
+          </div>
+          <span class="badge">全日开放</span>
+        </article>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-3);font-size:.9rem">活动信息以到店公告与预约确认为准，临时调整会通过预约时留下的联系方式同步通知。</p>
+    </div>
+  </section>
+
+  <section id="stories" style="background:linear-gradient(180deg,var(--bg),#fff)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">玩家评价</span>
+        <h2>他们为什么一再回来</h2>
+        <p>真实到店的玩家留下了这些反馈。我们保留了他们的原话，也保留了那些不那么完美的建议，因为一家多人联机咖啡厅想长久做下去，靠的是持续调整。</p>
+      </div>
+      <div class="story-grid">
+        <article class="story">
+          <div class="story-top">
+            <div class="avatar" aria-hidden="true">林</div>
+            <div><b>林一舟</b><small>固定队队长 · 到店 14 次</small></div>
+          </div>
+          <blockquote>“我们队四个人以前只能线上开黑，现在每两周来一次，隔间够用，插座也够。最意外的是喝的东西真的做得不错，不是那种随便应付的速溶。”</blockquote>
+          <div class="story-actions">
+            <button class="mini-btn like-story" data-id="1"><span class="heart">♥</span> 点赞 <span class="count">128</span></button>
+            <button class="mini-btn save-story" data-id="1">☆ 收藏</button>
+            <button class="mini-btn copy-story" data-id="1">复制链接</button>
+          </div>
+        </article>
+        <article class="story">
+          <div class="story-top">
+            <div class="avatar" aria-hidden="true">周</div>
+            <div><b>周晓曼</b><small>桌游新手 · 到店 4 次</small></div>
+          </div>
+          <blockquote>“我是被朋友硬拉来的，本来担心听不懂规则会尴尬。引导师花十分钟带我玩了一局，之后我自己都会主动约人了，这大概就是线下社交聚会空间的意义。”</blockquote>
+          <div class="story-actions">
+            <button class="mini-btn like-story" data-id="2"><span class="heart">♥</span> 点赞 <span class="count">96</span></button>
+            <button class="mini-btn save-story" data-id="2">☆ 收藏</button>
+            <button class="mini-btn copy-story" data-id="2">复制链接</button>
+          </div>
+        </article>
+        <article class="story">
+          <div class="story-top">
+            <div class="avatar" aria-hidden="true">陈</div>
+            <div><b>陈默</b><small>周末常客 · 到店 9 次</small></div>
+          </div>
+          <blockquote>“深夜场是我最喜欢的时段，安静但有同伴。咖喱饭和热可可的组合很实在，玩到一点也挺得住。希望周末能再多开两个隔间。”</blockquote>
+          <div class="story-actions">
+            <button class="mini-btn like-story" data-id="3"><span class="heart">♥</span> 点赞 <span class="count">74</span></button>
+            <button class="mini-btn save-story" data-id="3">☆ 收藏</button>
+            <button class="mini-btn copy-story" data-id="3">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2>带上你的队伍，或者一个人来也行</h2>
+          <p>多人联机咖啡厅不要求你组好局再进门。拼桌局、新手局与自由局每天都在进行，我们只负责把座位、饮品和游戏准备妥当。</p>
+          <ul>
+            <li>提前一天预约免排队</li>
+            <li>十人以上可包场</li>
+            <li>作品与赛事合作欢迎洽谈</li>
+          </ul>
+        </div>
+        <a class="btn btn-primary" href="#contact">预约到店</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="margin-inline:auto;text-align:center">
+        <span class="sec-tag">常见问题</span>
+        <h2>到店前你可能想知道</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">需要自带游戏设备吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不需要。门店提供主机、手柄、显示器与大部分桌游，也欢迎自带设备并使用我们提供的读卡器与转接线。多人联机咖啡厅的隔间均配备稳定网络与独立插座。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一个人去会不会尴尬？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每天下午与晚间都有拼桌局，到店时说明想参与拼桌即可，工作人员会安排人数合适的桌位。多数朋友在半小时内就能完成第一局合作游戏，不需要提前认识任何人。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多人联机咖啡厅的消费怎么计算？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>饮品与简餐按单品计价，隔间按小时计费，游戏体验项目可单点。多人同行时基础座位费按人头计算，深夜时段提供续杯方案，整体预算在预约页可以看到参考区间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以包场或承办主题赛事吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。十人以上的小规模包场、主题赛事、战队线下聚会与创作者线下见面会均在承接范围内。建议提前七天联系，我们会提供动线方案、饮品套餐与设备清单。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">有素食或无咖啡因的选择吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>有。菜单中标注了植物基、无咖啡因与低糖选项，也可以在点单时告知值班店员调整。夜间时段的简餐包含素食版本，口味与常规版本保持在同一水平。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-tag">预约到店</span>
+        <h2>告诉我们你的时间与人数</h2>
+        <p>提交后我们会按顺序联系确认座位与时段。多人联机咖啡厅的周末时段较紧张，建议提前一天预约，临时到店也可以在现场排队取号。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>门店信息</h3>
+          <ul class="info-list">
+            <li><b>门店</b><span>x疯狂多人xcafe（线下社交聚会空间主力店）</span></li>
+            <li><b>营业</b><span>周一至周四 12:00–24:00，周五至周日 11:00–02:00</span></li>
+            <li><b>座位</b><span>32 个联机座位、6 间小队隔间、2 张大桌</span></li>
+            <li><b>适合</b><span>组队开黑、桌游社交、主题赛事与小型包场</span></li>
+            <li><b>预约</b><span>提前 24 小时锁定座位，十人以上可包场</span></li>
+          </ul>
+        </div>
+        <div class="contact-card">
+          <h3>快速预约</h3>
+          <form class="mini-form" id="bookForm" novalidate>
+            <div>
+              <label for="bName">称呼</label>
+              <input id="bName" name="name" type="text" placeholder="例如：小陈" required>
+            </div>
+            <div>
+              <label for="bNum">到店人数</label>
+              <select id="bNum" name="num">
+                <option value="1-2">1–2 人</option>
+                <option value="3-4">3–4 人</option>
+                <option value="5-8">5–8 人</option>
+                <option value="9+">9 人以上（包场咨询）</option>
+              </select>
+            </div>
+            <div>
+              <label for="bTime">期望时段</label>
+              <input id="bTime" name="time" type="text" placeholder="例如：12 月 7 日 20:00" required>
+            </div>
+            <div>
+              <label for="bNote">备注</label>
+              <textarea id="bNote" name="note" placeholder="想玩的游戏、饮食偏好、是否需要拼桌"></textarea>
+            </div>
+            <button class="btn btn-primary" type="submit">提交预约</button>
+            <p class="form-note">提交即表示同意我们仅将信息用于本次预约确认，不会用于其他用途。</p>
+            <div class="form-ok" id="formOk" role="status">预约信息已收到，我们会在营业时间内联系你确认座位与时段。</div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>x疯狂多人xcafe</h4>
+        <p>x疯狂多人xcafe 是一间以多人联机咖啡厅为核心的线下社交聚会空间，专注组队游戏、桌游社交与主题赛事，让城市里的玩家在一间咖啡厅里找到同频的伙伴。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#features">空间亮点</a></li>
+          <li><a href="#menu">菜单与项目</a></li>
+          <li><a href="#schedule">本周活动</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>到店方式</h4>
+        <ul>
+          <li><a href="#contact">预约到店</a></li>
+          <li><a href="#stories">玩家评价</a></li>
+          <li><a href="#contact">包场与赛事合作</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 x疯狂多人xcafe · 多人联机咖啡厅与线下社交聚会空间</span>
+      <span>营业时间以到店公告为准 · 页面内容仅供到店参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"CafeOrCoffeeShop",
+  "name":"x疯狂多人xcafe",
+  "alternateName":"x疯狂多人xcafe 多人联机咖啡厅",
+  "description":"x疯狂多人xcafe 是面向年轻人的多人联机咖啡厅与线下社交聚会空间，提供多人开黑隔间、桌游社交、主题咖啡与深夜简餐。",
+  "url":"https://www.xcrazymulticafe.example/",
+  "servesCuisine":["咖啡","简餐","深夜食堂"],
+  "priceRange":"¥¥",
+  "openingHours":["Mo-Th 12:00-24:00","Fr-Su 11:00-02:00"],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.8","reviewCount":"312"},
+  "makesOffer":[
+    {"@type":"Offer","name":"多人联机隔间时段"},
+    {"@type":"Offer","name":"桌游与主机游戏体验"},
+    {"@type":"Offer","name":"主题赛事与包场服务"}
+  ]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById("navToggle");
+  var mainNav=document.getElementById("mainNav");
+  navToggle.addEventListener("click",function(){
+    var open=mainNav.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded",open?"true":"false");
+  });
+  mainNav.addEventListener("click",function(e){
+    if(e.target.tagName==="A"){
+      mainNav.classList.remove("open");
+      navToggle.setAttribute("aria-expanded","false");
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks=[].slice.call(document.querySelectorAll(".main-nav a"));
+  var sections=navLinks.map(function(a){return document.querySelector(a.getAttribute("href"));}).filter(Boolean);
+  function setActive(){
+    var pos=window.scrollY+120,cur=null;
+    sections.forEach(function(s){ if(s.offsetTop<=pos) cur=s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle("active",cur&&a.getAttribute("href")==="#"+cur.id);
+    });
+  }
+
+  /* ---------- Toast ---------- */
+  var toastEl=document.getElementById("toast"),
+      toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove("show");},2000);
+  }
+
+  /* ---------- 菜单数据 ---------- */
+  var menuItems=[
+    {id:"m1",cat:"coffee",title:"开黑冷萃",tag:"咖啡特调",price:"¥32",desc:"十二小时低温慢萃，入口干净回甘，长时间多人联机的稳定选择，续杯半价。",img:"https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80",alt:"x疯狂多人xcafe 开黑冷萃咖啡特调",likes:64},
+    {id:"m2",cat:"coffee",title:"小队手冲分享壶",tag:"咖啡特调",price:"¥68",desc:"一壶三杯，适合四人小队分着喝，豆单每季更换，附产地风味卡。",img:"https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=600&q=80",alt:"多人联机咖啡厅的小队手冲分享壶与咖啡豆",likes:51},
+    {id:"m3",cat:"coffee",title:"深夜热可可",tag:"咖啡特调",price:"¥28",desc:"70% 巧克力与海盐焦糖，无咖啡因版本可选，适合午夜长局。",img:"https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=600&q=80",alt:"线下社交聚会空间供应的深夜热可可",likes:47},
+    {id:"m4",cat:"food",title:"慢炖咖喱饭",tag:"深夜简餐",price:"¥45",desc:"八小时慢炖，咖喱浓度调整到能一边吃一边看屏幕的程度，配酸渍蔬菜。",img:"https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",alt:"多人联机咖啡厅深夜简餐慢炖咖喱饭",likes:58},
+    {id:"m5",cat:"food",title:"关东煮四人份",tag:"深夜简餐",price:"¥52",desc:"一份四项，适合多人围坐分食，汤底每日更替，附少量芥末。",img:"https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80",alt:"桌游咖啡馆的关东煮四人分享餐",likes:39},
+    {id:"m6",cat:"food",title:"黄油厚吐司",tag:"深夜简餐",price:"¥26",desc:"现烤厚切吐司配黄油与蜂蜜，出餐快，适合开局前的十分钟补给。",img:"https://images.unsplash.com/photo-1484723091739-30a097e8f929?auto=format&fit=crop&w=600&q=80",alt:"主题咖啡厅现烤黄油厚吐司简餐",likes:33},
+    {id:"m7",cat:"play",title:"小队隔间时段",tag:"联机体验",price:"¥58/时",desc:"半封闭四人隔间，含独立插座与语音友好桌面，按小时计费，两小时起。",img:"https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=600&q=80",alt:"x疯狂多人xcafe 半封闭四人开黑隔间",likes:86},
+    {id:"m8",cat:"play",title:"桌游引导局",tag:"联机体验",price:"¥39",desc:"引导师带玩，从规则讲解到实战约九十分钟，适合第一次到店的玩家。",img:"https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?auto=format&fit=crop&w=600&q=80",alt:"多人联机咖啡厅的桌游引导局现场",likes:72},
+    {id:"m9",cat:"play",title:"主题赛事报名",tag:"联机体验",price:"¥49",desc:"每周赛事单场报名，含参赛饮品一杯与纪念贴纸，名额有限需提前锁定。",img:"https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80",alt:"线下社交聚会空间的每周主题赛事报名",likes:68}
+  ];
+
+  var grid=document.getElementById("menuGrid"),
+      emptyTip=document.getElementById("emptyTip"),
+      searchInput=document.getElementById("menuSearch"),
+      chips=[].slice.call(document.querySelectorAll(".chip")),
+      activeFilter="all",
+      keyword="";
+
+  function renderMenu(){
+    var html="",n=0;
+    menuItems.forEach(function(it){
+      var okCat=(activeFilter==="all"||it.cat===activeFilter);
+      var okKw=(!keyword||it.title.indexOf(keyword)>-1||it.desc.indexOf(keyword)>-1||it.tag.indexOf(keyword)>-1);
+      if(okCat&&okKw){
+        n++;
+        html+='<article class="menu-card" data-id="'+it.id+'">'
+          +'<div class="thumb"><img src="'+it.img+'" alt="'+it.alt+'" loading="lazy" width="600" height="375">'
+          +'<span class="tagline">'+it.tag+'</span></div>'
+          +'<div class="menu-body"><h3>'+it.title+'</h3><p>'+it.desc+'</p>'
+          +'<div class="menu-meta"><span class="price">'+it.price+'</span>'
+          +'<button class="like-btn" data-id="'+it.id+'" aria-pressed="false"><span class="heart" aria-hidden="true">♥</span><span class="cnt">'+it.likes+'</span></button>'
+          +'</div></div></article>';
+      }
+    });
+    grid.innerHTML=html;
+    emptyTip.classList.toggle("show",n===0);
+  }
+
+  grid.addEventListener("click",function(e){
+    var btn=e.target.closest(".like-btn");
+    if(!btn)return;
+    var id=btn.getAttribute("data-id"),
+        item=menuItems.filter(function(m){return m.id===id;})[0];
+    var liked=btn.classList.toggle("liked");
+    btn.setAttribute("aria-pressed",liked?"true":"false");
+    item.likes+=liked?1:-1;
+    btn.querySelector(".cnt").textContent=item.likes;
+    if(liked) toast("已为「"+item.title+"」点赞");
+  });
+
+  chips.forEach(function(c){
+    c.addEventListener("click",function(){
+      chips.forEach(function(x){x.classList.remove("active");});
+      c.classList.add("active");
+      activeFilter=c.getAttribute("data-filter");
+      renderMenu();
+    });
+  });
+
+  searchInput.addEventListener("input",function(){
+    keyword=searchInput.value.trim();
+    renderMenu();
+  });
+
+  renderMenu();
+
+  /* ---------- 评价互动 ---------- */
+  document.querySelectorAll(".like-story").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var on=btn.classList.toggle("on");
+      var count=btn.querySelector(".count");
+      var v=parseInt(count.textContent,10)+(on?1:-1);
+      count.textContent=v;
+      toast(on?"已点赞这条评价":"已取消点赞");
+    });
+  });
+
+  document.querySelectorAll(".save-story").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var on=btn.classList.toggle("on");
+      btn.textContent=on?"★ 已收藏":"☆ 收藏";
+      toast(on?"已加入收藏":"已取消收藏");
+    });
+  });
+
+  document.querySelectorAll(".copy-story").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var id=btn.getAttribute("data-id");
+      var link=location.origin+location.pathname+"#stories";
+      var done=function(){toast("评价链接已复制");};
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done,function(){toast("复制失败，请手动复制地址");});
+      }else{
+        var ta=document.createElement("textarea");
+        ta.value=link;document.body.appendChild(ta);ta.select();
+        try{document.execCommand("copy");done();}catch(err){toast("复制失败，请手动复制地址");}
+        document.body.removeChild(ta);
+      }
+      btn.textContent="已复制";
+      setTimeout(function(){btn.textContent="复制链接";},1600);
+    });
+  });
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.querySelectorAll(".faq-q").forEach(function(q){
+    q.addEventListener("click",function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle("open");
+      q.setAttribute("aria-expanded",open?"true":"false");
+    });
+  });
+
+  /* ---------- 预约表单 ---------- */
+  var form=document.getElementById("bookForm"),
+      formOk=document.getElementById("formOk");
+  form.addEventListener("submit",function(e){
+    e.preventDefault();
+    var name=document.getElementById("bName").value.trim();
+    var time=document.getElementById("bTime").value.trim();
+    if(!name||!time){
+      toast("请填写称呼与期望时段");
+      (!name?document.getElementById("bName"):document.getElementById("bTime")).focus();
+      return;
+    }
+    formOk.classList.add("show");
+    toast("预约提交成功");
+    form.reset();
+    setTimeout(function(){formOk.classList.remove("show");},6000);
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById("toTop");
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+
+  var ticking=false;
+  window.addEventListener("scroll",function(){
+    if(ticking)return;
+    ticking=true;
+    requestAnimationFrame(function(){
+      toTop.classList.toggle("show",window.scrollY>520);
+      setActive();
+      ticking=false;
+    });
+  },{passive:true});
+  setActive();
+})();
+</script>
+</body>
+</html>
