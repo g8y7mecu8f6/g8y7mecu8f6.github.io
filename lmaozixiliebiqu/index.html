@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>绿帽子系列笔趣阁_绿帽子系列小说在线阅读_绿帽子系列全文目录</title>
+<meta name="description" content="绿帽子系列笔趣阁专注收录绿帽子系列小说全文与章节目录，提供在线阅读、角色解析、更新资讯与读者讨论，更新及时、页面清爽。">
+<meta name="keywords" content="绿帽子系列,绿帽子系列笔趣阁,绿帽子系列小说,绿帽子系列在线阅读,绿帽子系列目录">
+<link rel="canonical" href="https://example.com/">
+<style>
+:root{
+  --brand:#0f7b6c;
+  --brand-dark:#0a5b50;
+  --brand-soft:#e6f4f1;
+  --accent:#e08a3c;
+  --accent-soft:#fdf1e4;
+  --ink:#16211f;
+  --ink-2:#3d4d49;
+  --ink-3:#6b7b77;
+  --line:#d6e2df;
+  --bg:#f5f9f8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(15,60,54,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .dot{width:1.5rem;height:1.5rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:900}
+.nav-toggle{
+  display:none;background:var(--brand-soft);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.4rem .7rem;font-size:1.1rem;line-height:1;
+}
+.main-nav ul{display:flex;list-style:none;margin:0;padding:0;gap:.35rem}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:10px;color:var(--ink-2);font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-search{display:flex;gap:.4rem;align-items:center}
+.nav-search input{
+  width:11rem;max-width:38vw;padding:.45rem .7rem;border:1px solid var(--line);border-radius:10px;
+  background:#fff;color:var(--ink);font-size:.9rem;
+}
+.nav-search input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px var(--brand-soft)}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#ffffff 0%,var(--brand-soft) 60%,#dff0ec 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);
+  color:var(--brand-dark);font-size:.82rem;padding:.28rem .8rem;border-radius:999px;margin-bottom:1rem;
+  box-shadow:var(--shadow);
+}
+.eyebrow::before{content:"";width:.45rem;height:.45rem;border-radius:50%;background:var(--accent)}
+h1{font-size:clamp(1.85rem,3.6vw,2.9rem);line-height:1.3;margin:.2rem 0 1rem;letter-spacing:.5px}
+h1 span{color:var(--brand)}
+.lead{color:var(--ink-2);font-size:1.05rem;max-width:38em;margin:0 0 1.4rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.7rem 1.3rem;border-radius:12px;
+  border:1px solid transparent;font-weight:600;font-size:.95rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(15,123,108,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid var(--line);
+}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card .cap{padding:1rem 1.2rem}
+.hero-card .cap strong{display:block;font-size:1rem;color:var(--brand-dark)}
+.hero-card .cap p{margin:.35rem 0 0;color:var(--ink-3);font-size:.9rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.8rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.stat span{font-size:.82rem;color:var(--ink-3)}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.45rem,2.6vw,2.1rem);margin:.2rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag-label{font-size:.8rem;font-weight:700;color:var(--accent);letter-spacing:2px;text-transform:uppercase}
+
+.grid{display:grid;gap:1.3rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8d2}
+.card h3{margin:.1rem 0 .6rem;font-size:1.1rem;color:var(--brand-dark)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .meta{margin-top:.9rem;font-size:.82rem;color:var(--ink-3);display:flex;gap:.8rem;flex-wrap:wrap}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.88rem;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--ink-3);margin-left:auto}
+
+/* list cards */
+.chapter-card{display:flex;flex-direction:column;gap:.55rem;position:relative}
+.badge{
+  align-self:flex-start;font-size:.75rem;font-weight:700;padding:.16rem .55rem;border-radius:6px;
+  background:var(--accent-soft);color:#a15c17;
+}
+.badge.new{background:var(--brand-soft);color:var(--brand-dark)}
+.card-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.9rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);border-radius:10px;padding:.34rem .7rem;font-size:.85rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.liked{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a15c17}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+.split ul{padding-left:1.1rem;color:var(--ink-2);margin:1rem 0 0}
+.split li{margin-bottom:.45rem}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.55rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding-left:2rem;margin-bottom:1.35rem}
+.timeline li::before{
+  content:"";position:absolute;left:.2rem;top:.55rem;width:.75rem;height:.75rem;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);
+}
+.timeline time{display:block;font-size:.82rem;color:var(--accent);font-weight:700}
+.timeline strong{display:block;color:var(--brand-dark);margin:.15rem 0 .2rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.94rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  padding:1rem 1.2rem;background:none;border:0;text-align:left;font-weight:600;color:var(--ink);
+}
+.faq-q .sign{flex:0 0 auto;color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* cta band */
+.cta-band{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:var(--radius);padding:2.4rem;display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.cta-band h2{margin:0 0 .5rem;font-size:1.5rem;color:#fff}
+.cta-band p{margin:0;color:#d9efeb;max-width:42em}
+.cta-band .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:none}
+.cta-band .btn-primary:hover{background:#e6f4f1}
+
+/* footer */
+.site-footer{background:#0c211f;color:#b9cdc9;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#b9cdc9;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1rem;font-size:.85rem;color:#8ea6a1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0c211f;color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.4rem 0}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);padding:.6rem 4%;box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.6rem .8rem}
+  .nav-search{order:3}
+  .nav-search input{width:8.5rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  section{padding:2.4rem 0}
+  .cta-band{padding:1.6rem}
+  .result-note{margin-left:0;width:100%}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 100%;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="dot">绿</span>绿帽子系列笔趣阁</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">作品概览</a></li>
+        <li><a href="#chapters">章节目录</a></li>
+        <li><a href="#characters">角色解析</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#guide">阅读指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-search">
+      <label class="sr-only" for="siteSearch">搜索绿帽子系列章节</label>
+      <input id="siteSearch" type="search" placeholder="搜索章节 / 角色" autocomplete="off">
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">绿帽子系列笔趣阁 · 正版目录整理</span>
+        <h1>绿帽子系列<span>笔趣阁</span>在线阅读与全文目录</h1>
+        <p class="lead">绿帽子系列笔趣阁为读者整理绿帽子系列小说的完整章节目录、卷标与更新节奏。页面按卷标注字数、主要角色和最值得读的片段，方便新读者从头入门，也方便追更读者快速定位最新一章。所有内容围绕绿帽子系列的叙事脉络展开，读到哪、该读哪，一目了然。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节目录</a>
+          <a class="btn btn-ghost" href="#characters">了解主要角色</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>6</b><span>卷章结构</span></div>
+          <div class="stat"><b>128</b><span>已收录章节</span></div>
+          <div class="stat"><b>每日</b><span>目录更新</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://picsum.photos/seed/lvmaozi-hero/800/600" alt="绿帽子系列笔趣阁作品封面色调与书架示意" loading="eager">
+        <figcaption class="cap">
+          <strong>绿帽子系列 · 第一卷上线</strong>
+          <p>从开篇的误会到中段的身份反转，绿帽子系列把日常关系写成了层层递进的谜题。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">About</span>
+        <h2>绿帽子系列是一部什么样的作品</h2>
+        <p>绿帽子系列笔趣阁把这部系列作品的叙事特征、人物关系与阅读顺序整理成可检索的说明，帮助你在进入正文前建立清晰预期。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>故事底色</h3>
+          <p>绿帽子系列以都市生活为舞台，用日常对话推动情节。作者不靠夸张冲突，而是让误会、猜忌与信任一点点累积，最终在关键章节集中释放，读起来有持续的回味空间。</p>
+          <div class="meta"><span>题材：都市情感</span><span>基调：悬念叙事</span></div>
+        </article>
+        <article class="card">
+          <h3>结构安排</h3>
+          <p>全系列分成六卷，每卷以一个核心事件为中心。绿帽子系列笔趣阁在目录中标注了每卷的关键转折章，方便跳读，也方便二刷时只看核心段落。</p>
+          <div class="meta"><span>卷数：6</span><span>转折章：12 处</span></div>
+        </article>
+        <article class="card">
+          <h3>阅读门槛</h3>
+          <p>不需要提前了解前情，第一卷前五章已经把人物关系交代清楚。绿帽子系列的章节长度控制在 2000 至 3500 字之间，适合通勤和睡前分段阅读。</p>
+          <div class="meta"><span>难度：入门友好</span><span>节奏：中速推进</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHAPTERS -->
+  <section id="chapters" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">Contents</span>
+        <h2>绿帽子系列笔趣阁章节目录与筛选</h2>
+        <p>按卷、按标签筛选章节，也可以直接在导航栏搜索关键词。点击卡片上的“赞”与“收藏”可以看到状态变化，方便记录你的阅读进度。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="章节标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="opening">开篇卷</button>
+        <button class="chip" data-filter="turn">转折章</button>
+        <button class="chip" data-filter="finale">终章</button>
+        <button class="chip" data-filter="new">最新更新</button>
+        <span class="result-note" id="resultNote">共 6 个章节卡片</span>
+      </div>
+
+      <div class="grid grid-3" id="chapterGrid">
+
+        <article class="card chapter-card" data-tags="opening" data-title="第一卷 第一章 初次相遇">
+          <span class="badge">第一卷</span>
+          <h3>第一章 · 初次相遇</h3>
+          <p>故事从一场临时聚会开始。绿帽子系列在这一章埋下第一个伏笔：一句无心的玩笑，成为后面所有误会的源头。读者会记住那个坐在窗边、始终没有开口的人。</p>
+          <div class="meta"><span>约 2400 字</span><span>出场：4 人</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="126"><span class="ico">♡</span> <span class="num">126</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="opening" data-title="第一卷 第四章 沉默的晚餐">
+          <span class="badge">第一卷</span>
+          <h3>第四章 · 沉默的晚餐</h3>
+          <p>一顿本该轻松的晚饭，因为一句迟到二十分钟的解释而彻底变味。绿帽子系列在这里第一次正面描写人物的心理防线，读者能清楚看到每个人都在隐瞒一件小事。</p>
+          <div class="meta"><span>约 2800 字</span><span>转折：1 处</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="98"><span class="ico">♡</span> <span class="num">98</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="turn" data-title="第二卷 第七章 误会的边界">
+          <span class="badge new">转折章</span>
+          <h3>第七章 · 误会的边界</h3>
+          <p>绿帽子系列第一次把视角切换给旁观者。原来所有被忽略的细节都指向同一个答案，只是没有人愿意先说破。这一章是整套目录里被重复阅读最多的一章。</p>
+          <div class="meta"><span>约 3100 字</span><span>视角：切换</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="174"><span class="ico">♡</span> <span class="num">174</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="turn" data-title="第三卷 第十章 旧照片">
+          <span class="badge new">转折章</span>
+          <h3>第十章 · 旧照片</h3>
+          <p>一张被压在抽屉底部的旧照片重新出现，把时间线往前拉了三年。绿帽子系列借此补完了人物动机，也让读者明白第一章那句玩笑的真正分量。</p>
+          <div class="meta"><span>约 2600 字</span><span>时间线：回溯</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="112"><span class="ico">♡</span> <span class="num">112</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="finale" data-title="第五卷 第十五章 各自的选择">
+          <span class="badge">第五卷</span>
+          <h3>第十五章 · 各自的选择</h3>
+          <p>所有人都要做出决定：是继续维持体面的沉默，还是把真相摊在桌面上。绿帽子系列用对话代替旁白，把选择写得克制而有分量。</p>
+          <div class="meta"><span>约 3300 字</span><span>冲突：至高</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="151"><span class="ico">♡</span> <span class="num">151</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card chapter-card" data-tags="new finale" data-title="第六卷 第十九章 收束">
+          <span class="badge new">最新更新</span>
+          <h3>第十九章 · 收束</h3>
+          <p>绿帽子系列的收束章没有给出标准答案，而是把每个人的结局交还给他们自己的日常。结尾的一段独白，是整套目录里最适合反复读的段落。</p>
+          <div class="meta"><span>约 2900 字</span><span>更新：近期</span></div>
+          <div class="card-actions">
+            <button class="icon-btn like" data-count="203"><span class="ico">♡</span> <span class="num">203</span></button>
+            <button class="icon-btn save">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">Characters</span>
+        <h2>绿帽子系列主要角色与关系网</h2>
+        <p>理解人物关系，比记住情节更重要。绿帽子系列笔趣阁把几条关键关系链拆开讲清楚，读正文时就不容易迷失。</p>
+      </div>
+      <div class="split">
+        <img src="https://picsum.photos/seed/lvmaozi-roles/900/620" alt="绿帽子系列主要角色关系示意插画" loading="lazy">
+        <div>
+          <h3 style="margin-top:0;color:var(--brand-dark)">三条关系链，撑起整个故事</h3>
+          <p>绿帽子系列并不靠单一人物的秘密推动情节，而是让三条关系链互相咬合。链条 A 是夫妻之间的信任消耗，链条 B 是旁观者的迟疑与介入，链条 C 是时间线里被反复提及的三年空白。</p>
+          <ul>
+            <li><strong>链条 A：</strong>从一句玩笑开始，到一次次解释失败结束，展示信任如何被细节磨损。</li>
+            <li><strong>链条 B：</strong>旁观者掌握更多信息却选择沉默，是绿帽子系列最有张力的设计。</li>
+            <li><strong>链条 C：</strong>三年的空白被照片和旧物一点点补全，让读者在脑内自行拼出真相。</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-3" style="margin-top:2rem">
+        <article class="card">
+          <h3>讲述者</h3>
+          <p>第一人称视角，语气平实，很少直接评价他人。绿帽子系列的悬念很大程度上来自这名讲述者“看见但不说”的克制。</p>
+          <div class="meta"><span>出场：全集</span></div>
+        </article>
+        <article class="card">
+          <h3>关键当事人</h3>
+          <p>行动果断、表达却含糊。其每一次选择都让误会加深一层，也是读者争论最多的人物。绿帽子系列的转折章几乎都由该人物触发。</p>
+          <div class="meta"><span>出场：第 1—19 章</span></div>
+        </article>
+        <article class="card">
+          <h3>沉默的旁观者</h3>
+          <p>知道最多，说得最少。在第七章视角切换后，这个角色的作用被彻底改写，成为绿帽子系列中信息量最大的一环。</p>
+          <div class="meta"><span>出场：第 2—19 章</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">Updates</span>
+        <h2>绿帽子系列更新资讯与目录动态</h2>
+        <p>这里记录绿帽子系列的目录调整、卷标说明与读者反馈整理，方便追更读者第一时间了解变化。</p>
+      </div>
+      <ul class="timeline">
+        <li>
+          <time datetime="2026-12-03">2026 年 12 月 3 日</time>
+          <strong>第六卷收束章目录校对完成</strong>
+          <p>绿帽子系列笔趣阁完成了第六卷全部章节的校对，修正了两处时间线表述，并补充了终章后的阅读提示。目录顺序保持不变，原有的收藏记录不受影响。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-26">2026 年 11 月 26 日</time>
+          <strong>第七章新增视角说明</strong>
+          <p>针对读者反馈，绿帽子系列在第二卷第七章前加入了简短的视角提示，说明本章为旁观者视角，避免初读时产生人物混淆。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-19">2026 年 11 月 19 日</time>
+          <strong>章节标签筛选功能上线</strong>
+          <p>目录页新增按开篇卷、转折章、终章、最新更新四个标签筛选的能力，并支持页面内关键词搜索，绿帽子系列的检索效率明显提升。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-08">2026 年 11 月 8 日</time>
+          <strong>读者共读计划第一季开启</strong>
+          <p>围绕绿帽子系列前三卷展开的共读讨论启动，每周聚焦一卷，重点记录误会的形成过程与人物选择的合理性，参与者反馈集中在角色动机部分。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">Guide</span>
+        <h2>绿帽子系列阅读指南：三种读法</h2>
+        <p>同一部作品，不同读法得到的东西完全不同。绿帽子系列笔趣阁整理出三种常见路径，你可以按自己的时间安排选择。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>顺读法</h3>
+          <p>从第一卷第一章按顺序读到终章，完整经历误会累积、真相浮现、选择落地的全过程。适合周末整段时间阅读，也最能体会绿帽子系列的节奏设计。</p>
+          <div class="meta"><span>建议：连续阅读</span></div>
+        </article>
+        <article class="card">
+          <h3>转折跳读法</h3>
+          <p>先读标注为“转折章”的四个章节，再回到开篇补足细节。这种方式适合时间碎片化的读者，能在四十分钟内抓住绿帽子系列的主干。</p>
+          <div class="meta"><span>建议：40 分钟</span></div>
+        </article>
+        <article class="card">
+          <h3>二刷复盘法</h3>
+          <p>读完终章后回头重看开篇几章，你会发现大量被忽略的暗示。绿帽子系列的伏笔密度较高，二刷时常有新的理解，尤其是对话里的停顿。</p>
+          <div class="meta"><span>建议：笔记配合</span></div>
+        </article>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.6rem">
+        <article class="card">
+          <h3>阅读节奏建议</h3>
+          <p>绿帽子系列单章长度中等，建议每次读两到三章，中间留出消化时间。连续追更容易忽略细节，而细节恰恰是这部作品的核心。遇到视角切换的章节，可以放慢速度，注意叙述者能知道什么、不能知道什么。</p>
+        </article>
+        <article class="card">
+          <h3>做笔记的小技巧</h3>
+          <p>只记三类信息就够了：谁在什么时间说了什么、谁选择了沉默、哪些物品被反复提及。绿帽子系列把关键线索都放在日常物件里，一张照片、一张迟到的纸条，都可能在后文回收。</p>
+        </article>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>准备好从第一章开始了吗</h2>
+          <p>绿帽子系列笔趣阁已按卷整理好目录与阅读顺序，建议先看作品概览，再按需选择顺读或跳读。</p>
+        </div>
+        <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag-label">FAQ</span>
+        <h2>关于绿帽子系列笔趣阁的常见问题</h2>
+        <p>以下问题来自读者最常提出的疑问，点击标题即可展开查看。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">绿帽子系列应该从哪一章开始读？<span class="sign">+</span></button>
+          <div class="faq-a">建议从第一卷第一章开始顺读。前五章已完成主要人物登场和关系铺垫，随后进入第二卷的转折部分。如果时间紧张，也可以先读标注为“转折章”的第七章，再回头补开篇内容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">绿帽子系列的章节为什么有视角切换？<span class="sign">+</span></button>
+          <div class="faq-a">视角切换是绿帽子系列重要的叙事手法。同一事件由不同人物讲述，信息的完整度不同，读者需要自行判断谁在回避、谁在补充。第七章开始的那次切换，是理解整部作品的关键节点。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">绿帽子系列笔趣阁的目录会持续更新吗？<span class="sign">+</span></button>
+          <div class="faq-a">会。目录页按卷维护，新增内容、校对修正与标签调整都会在“更新资讯”栏目同步说明，方便追更读者确认自己读到的最新位置。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和点赞的记录保存在哪里？<span class="sign">+</span></button>
+          <div class="faq-a">点赞与收藏状态在本次浏览会话中保持可见，页面刷新后会恢复初始状态。建议同时用自己的方式记录阅读进度，例如截图保存目录页。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面搜索能搜到什么内容？<span class="sign">+</span></button>
+          <div class="faq-a">导航栏的搜索框可以筛选章节卡片，支持章节名与卷标的模糊匹配；正文区域的搜索没有结果时会给出明确提示，并自动恢复全部章节显示。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>绿帽子系列笔趣阁</h3>
+        <p style="font-size:.9rem;color:#9fb6b1;margin:.4rem 0 0">围绕绿帽子系列整理章节目录、角色关系与阅读指引，内容以目录结构和阅读体验为主。页面信息定期校对，帮助你稳定追更。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">作品概览</a></li>
+          <li><a href="#chapters">章节目录</a></li>
+          <li><a href="#characters">角色解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>阅读支持</h3>
+        <ul>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#guide">阅读指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <ul>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 绿帽子系列笔趣阁 · 目录整理与阅读指引</span>
+      <span>内容仅用于目录与阅读说明，人物与情节均以文学创作为目的</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "绿帽子系列笔趣阁",
+  "alternateName": "绿帽子系列目录",
+  "url": "https://example.com/",
+  "description": "绿帽子系列笔趣阁专注收录绿帽子系列小说全文与章节目录，提供在线阅读、角色解析、更新资讯与读者讨论。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "绿帽子系列笔趣阁"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#chapterGrid .chapter-card');
+  var note = document.getElementById('resultNote');
+  function applyFilter(tag, keyword){
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').split(' ');
+      var title = card.dataset.title || '';
+      var matchTag = (tag === 'all' || tags.indexOf(tag) > -1);
+      var matchKw = (!keyword || title.indexOf(keyword) > -1);
+      var ok = matchTag && matchKw;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    note.textContent = shown > 0 ? ('共 ' + shown + ' 个章节卡片') : '未找到匹配的章节';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      applyFilter(chip.dataset.filter, document.getElementById('siteSearch').value.trim());
+    });
+  });
+
+  /* 搜索过滤 */
+  var search = document.getElementById('siteSearch');
+  search.addEventListener('input', function(){
+    var kw = search.value.trim();
+    var active = document.querySelector('.chip.active');
+    applyFilter(active ? active.dataset.filter : 'all', kw);
+    if(kw && note.textContent === '未找到匹配的章节'){
+      showToast('没有找到包含“' + kw + '”的章节，请换个关键词试试');
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var n = parseInt(btn.dataset.count, 10);
+      var liked = btn.classList.toggle('liked');
+      n = liked ? n + 1 : n - 1;
+      btn.dataset.count = n;
+      numEl.textContent = n;
+      btn.querySelector('.ico').textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.icon-btn.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
